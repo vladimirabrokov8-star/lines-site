@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <base href="/lines-site/app/">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LINES: прогулки и встречи вживую</title>
+  <meta name="description" content="Прогулки, пробежки и встречи в Ташкенте. Посмотрите событие и запишитесь прямо в браузере, без установки.">
+  <meta name="theme-color" content="#1f36d1">
+
+  <!-- Карточка ссылки в Telegram и Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LINES">
+  <meta property="og:title" content="Меньше экрана. Больше жизни.">
+  <meta property="og:description" content="Прогулки, пробежки и встречи в Ташкенте. Запись прямо в браузере, без установки.">
+  <meta property="og:image" content="https://vladimirabrokov8-star.github.io/lines-site/app/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="LINES">
+  <link rel="apple-touch-icon" href="icons/Icon-192.png">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <style>
+    html, body { margin: 0; height: 100%; background: #1f36d1; }
+    #splash { position: fixed; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px; color: #fff; font: 800 34px/1 system-ui, sans-serif; letter-spacing: .04em; }
+    #splash i { width: 120px; height: 10px; border-radius: 5px; background: rgba(255,255,255,.2); overflow: hidden; }
+    #splash i::after { content: ""; display: block; width: 45%; height: 100%; border-radius: 5px; background: #ff6b57; animation: run 1.1s ease-in-out infinite alternate; }
+    #splash p { margin: 0; font-size: 15px; font-weight: 500; letter-spacing: 0; line-height: 1.4; text-align: center; padding: 0 24px; }
+    @keyframes run { to { transform: translateX(122%); } }
+    @media (prefers-reduced-motion: reduce) { #splash i::after { animation: none; } }
+  </style>
+</head>
+<body>
+  <div id="splash"><span>LINES</span><i></i><noscript><p>Включите JavaScript, чтобы увидеть событие.</p></noscript></div>
+  <script>
+    addEventListener('flutter-first-frame', function () { document.getElementById('splash').remove(); });
+  </script>
+  <script src="flutter_bootstrap.js" async></script>
+</body>
+</html>

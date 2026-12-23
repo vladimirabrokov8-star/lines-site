@@ -1,0 +1,616 @@
+{
+ "version": 5,
+ "updated": "2026-12-09",
+ "min_app_build": 1,
+ "theme": {
+  "primary": "#1f36d1",
+  "accent": "#ff6b57",
+  "highlight": "#ffc93c",
+  "ink": "#111733",
+  "muted": "#4d5277",
+  "card": "#f5f6ff",
+  "line": "#e0e3fb"
+ },
+ "features": {
+  "donations": true,
+  "mutual_choice": true,
+  "waitlist": true,
+  "geo_checkin": true,
+  "qr_donation": true,
+  "languages": [
+   "RU",
+   "UZ",
+   "EN"
+  ],
+  "guest_browse": true,
+  "min_age": 18,
+  "max_participants": 99,
+  "mutual_choice_categories": [
+   "date"
+  ],
+  "org_auto_approve": true,
+  "checkin_radius_m": 300,
+  "event_premoderation": false,
+  "tg_autopost": false,
+  "tg_channel": "",
+  "org_max_upcoming": 4,
+  "event_min_lead_hours": 48,
+  "abuse": {
+   "window_days": 30,
+   "moves_per_org": 3,
+   "move_far_days": 14,
+   "moves_per_event": 2,
+   "cancels_per_org": 3,
+   "cancel_rate": 0.5,
+   "quick_cancel_hours": 24,
+   "late_cancel_hours": 24,
+   "noshow_min": 3,
+   "noshow_rate": 0.5,
+   "reports_per_org": 3,
+   "inflate_min_booked": 5,
+   "inflate_attend_rate": 0.2,
+   "fresh_account_hours": 24,
+   "fresh_accounts_per_event": 3,
+   "bookings_per_user_week": 10,
+   "user_cancels": 5
+  }
+ },
+ "map": {
+  "tiles": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+  "fallback": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}",
+  "attribution": "© участники OpenStreetMap",
+  "center": [
+   41.3111,
+   69.2797
+  ],
+  "zoom": 12.8
+ },
+ "city": "Ташкент",
+ "strings": {
+  "login_title_1": "Меньше экрана. ",
+  "login_title_2": "Больше жизни.",
+  "login_text": "Прогулки, пробежки, гастротуры и языковые клубы в Ташкенте. Выбирай по интересам и приходи знакомиться вживую.",
+  "login_tg": "Войти через Telegram",
+  "login_google": "Войти через Google",
+  "login_guest": "Смотреть события без входа",
+  "login_legal": "Только для 18+. Входя, вы принимаете Правила и Политику конфиденциальности.",
+  "age_title": "Вам есть 18 лет?",
+  "age_text": "LINES только для взрослых.",
+  "book": "Записаться · бесплатно",
+  "waitlist": "Встать в лист ожидания",
+  "booked_title": "Вы записаны!",
+  "booked_text": "Место за вами. Если планы поменяются, отмените запись: его получит первый из листа ожидания.",
+  "donation_note": "Прогулка бесплатная. После неё можно поддержать организатора через Payme или Paynet.",
+  "limit_note": "Крутите барабан, от 2 до 99. От 100 человек нужно разрешение хокимията, поэтому больше нельзя.",
+  "share_suffix": "Запись в приложении LINES"
+ },
+ "categories": [
+  {
+   "id": "sport",
+   "name": "Спорт",
+   "live": true,
+   "color": "#149174",
+   "subs": [
+    "Бег",
+    "Велопрогулки",
+    "Йога на воздухе",
+    "Воркаут",
+    "Скандинавская ходьба",
+    "Хайкинг"
+   ]
+  },
+  {
+   "id": "city",
+   "name": "Город и история",
+   "live": true,
+   "color": "#ff6b57",
+   "subs": [
+    "Обзорные",
+    "Архитектура и модерн",
+    "Старый город",
+    "Музеи"
+   ]
+  },
+  {
+   "id": "lang",
+   "name": "Языки",
+   "live": true,
+   "color": "#1f36d1",
+   "subs": [
+    "Английский",
+    "Узбекский",
+    "Русский разговорный",
+    "Корейский"
+   ]
+  },
+  {
+   "id": "food",
+   "name": "Гастро",
+   "live": true,
+   "color": "#7b4fd6",
+   "subs": [
+    "Базары",
+    "Плов и чайханы",
+    "Кофейни",
+    "Уличная еда"
+   ]
+  },
+  {
+   "id": "walk",
+   "name": "Прогулки",
+   "live": false,
+   "subs": [
+    "Парки",
+    "Вечерние"
+   ]
+  },
+  {
+   "id": "hobby",
+   "name": "Хобби и творчество",
+   "live": false,
+   "subs": [
+    "Фото",
+    "Скетчинг"
+   ]
+  },
+  {
+   "id": "ideas",
+   "name": "Люди и идеи",
+   "live": false,
+   "subs": [
+    "Лекции на ходу"
+   ]
+  },
+  {
+   "id": "date",
+   "name": "Знакомства",
+   "live": true,
+   "subs": [
+    "Для одиноких",
+    "Новые жители"
+   ]
+  }
+ ],
+ "districts": [
+  "Мирабад",
+  "Юнусабад",
+  "Шайхантахур",
+  "Яккасарай",
+  "Чиланзар",
+  "Мирзо-Улугбек"
+ ],
+ "languages": [
+  "Русский",
+  "Oʻzbekcha",
+  "English"
+ ],
+ "tabs": {
+  "participant": [
+   {
+    "icon": "home",
+    "label": "Главная",
+    "screen": "home"
+   },
+   {
+    "icon": "map",
+    "label": "Карта",
+    "screen": "map"
+   },
+   {
+    "icon": "calendar",
+    "label": "Мои",
+    "screen": "my"
+   },
+   {
+    "icon": "person",
+    "label": "Профиль",
+    "screen": "profile"
+   }
+  ],
+  "organizer": [
+   {
+    "icon": "dashboard",
+    "label": "Кабинет",
+    "screen": "org_home"
+   },
+   {
+    "icon": "chart",
+    "label": "Статистика",
+    "screen": "org_stats"
+   },
+   {
+    "icon": "person",
+    "label": "Профиль",
+    "screen": "profile"
+   }
+  ]
+ },
+ "event_screen": {
+  "sections": [
+   "tags",
+   "title",
+   "when",
+   "place",
+   "language",
+   "seats",
+   "organizer",
+   "description",
+   "donation_note",
+   "share",
+   "report"
+  ]
+ },
+ "screens": {
+  "home": {
+   "blocks": [
+    {
+     "type": "header",
+     "eyebrow": "Ташкент",
+     "eyebrow_icon": "place",
+     "title": "Куда пойдём\nна выходных?",
+     "icon": "bell",
+     "action": {
+      "type": "toast",
+      "text": "Мы пришлём уведомление, когда появятся новые события."
+     }
+    },
+    {
+     "type": "search",
+     "placeholder": "Поиск: бег, Чорсу, английский",
+     "filters_button": true
+    },
+    {
+     "type": "category_chips"
+    },
+    {
+     "type": "event_list",
+     "title": "Сегодня и завтра",
+     "days_max": 1,
+     "show_count": true,
+     "empty": "Сегодня и завтра ничего нет"
+    },
+    {
+     "type": "promo",
+     "visible_if": "not_organizer",
+     "color": "highlight",
+     "title": "Ведёте прогулки или клуб?",
+     "text": "Подайте заявку организатора: события, запись участников и донаты в одном месте.",
+     "button": "Стать организатором",
+     "action": {
+      "type": "become_organizer"
+     }
+    },
+    {
+     "type": "event_list",
+     "title": "Дальше на неделе",
+     "days_min": 2
+    }
+   ]
+  },
+  "map": {
+   "blocks": [
+    {
+     "type": "events_map"
+    }
+   ]
+  },
+  "my": {
+   "padding": 18,
+   "blocks": [
+    {
+     "type": "title",
+     "text": "Мои события"
+    },
+    {
+     "type": "login_gate",
+     "text": "Войдите, чтобы записываться на события и получать напоминания."
+    },
+    {
+     "type": "after_walk_banner",
+     "visible_if": "logged_in",
+     "title": "Как прошла прогулка?",
+     "text": "Оценка, «Поддержать» и с кем продолжить общение."
+    },
+    {
+     "type": "my_events",
+     "visible_if": "logged_in"
+    },
+    {
+     "type": "note",
+     "visible_if": "logged_in",
+     "icon": "bell",
+     "text": "Во время события отметим «был» по геолокации, если разрешите (координаты не храним). Если из листа ожидания освободится место, пришлём уведомление."
+    }
+   ]
+  },
+  "profile": {
+   "blocks": [
+    {
+     "type": "profile_header"
+    },
+    {
+     "type": "login_gate",
+     "padding": 18,
+     "text": "Войдите через Telegram или Google, чтобы записываться, подписываться на организаторов и создавать свои события."
+    },
+    {
+     "type": "kpi_row",
+     "visible_if": "logged_in",
+     "items": [
+      {
+       "value": "{my_walks}",
+       "label": "прогулок"
+      },
+      {
+       "value": "{my_matches}",
+       "label": "знакомства"
+      },
+      {
+       "value": "{my_reviews}",
+       "label": "отзывов"
+      }
+     ]
+    },
+    {
+     "type": "section_title",
+     "visible_if": "logged_in",
+     "text": "Интересы"
+    },
+    {
+     "type": "chips",
+     "visible_if": "logged_in",
+     "items": [
+      {
+       "text": "Бег",
+       "on": true
+      },
+      {
+       "text": "Экскурсии",
+       "on": true
+      },
+      {
+       "text": "Английский",
+       "on": true
+      },
+      {
+       "text": "Базары"
+      },
+      {
+       "text": "+ добавить",
+       "action": {
+        "type": "toast",
+        "text": "Выбор интересов — в следующей версии"
+       }
+      }
+     ]
+    },
+    {
+     "type": "follows",
+     "visible_if": "logged_in"
+    },
+    {
+     "type": "mode_switch",
+     "visible_if": "logged_in"
+    },
+    {
+     "type": "menu",
+     "items": [
+      {
+       "icon": "language",
+       "label": "Язык приложения",
+       "action": {
+        "type": "language"
+       },
+       "value_key": "lang"
+      },
+      {
+       "icon": "heart",
+       "label": "Знакомства",
+       "value_key": "matches",
+       "visible_if": "logged_in",
+       "action": {
+        "type": "open_matches"
+       }
+      },
+      {
+       "icon": "bell",
+       "label": "Уведомления",
+       "value": "Push",
+       "visible_if": "logged_in",
+       "action": {
+        "type": "toast",
+        "text": "Настройки уведомлений — в следующей версии"
+       }
+      },
+      {
+       "icon": "place",
+       "label": "Геолокация во время событий",
+       "value_key": "geo",
+       "visible_if": "logged_in",
+       "action": {
+        "type": "toggle_geo"
+       }
+      },
+      {
+       "icon": "rules",
+       "label": "Правила сообщества",
+       "action": {
+        "type": "open_screen",
+        "screen": "rules",
+        "sheet": true
+       }
+      },
+      {
+       "icon": "info",
+       "label": "О проекте",
+       "action": {
+        "type": "open_screen",
+        "screen": "about"
+       }
+      },
+      {
+       "icon": "shield",
+       "label": "Политика конфиденциальности",
+       "action": {
+        "type": "open_url",
+        "url": "https://vladimirabrokov8-star.github.io/lines-site/privacy.html"
+       }
+      },
+      {
+       "icon": "mail",
+       "label": "Удалить аккаунт",
+       "visible_if": "logged_in",
+       "action": {
+        "type": "open_url",
+        "url": "mailto:linesuz.app@gmail.com?subject=%D0%A3%D0%B4%D0%B0%D0%BB%D0%B8%D1%82%D1%8C%20%D0%B0%D0%BA%D0%BA%D0%B0%D1%83%D0%BD%D1%82%20LINES"
+       }
+      },
+      {
+       "icon": "admin",
+       "label": "Админка",
+       "visible_if": "admin",
+       "action": {
+        "type": "open_admin"
+       }
+      }
+     ]
+    },
+    {
+     "type": "button",
+     "visible_if": "logged_in",
+     "text": "Выйти",
+     "style": "outline",
+     "action": {
+      "type": "logout"
+     }
+    },
+    {
+     "type": "config_info"
+    }
+   ]
+  },
+  "rules": {
+   "title": "Правила сообщества",
+   "padding": 24,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Только 18+.",
+      "Уважаем друг друга, без навязчивости после встречи.",
+      "Никакой политики и агитации на событиях.",
+      "До 99 участников: больше — нужно разрешение хокимията.",
+      "Донаты только организаторам, не чиновникам."
+     ]
+    }
+   ]
+  },
+  "about": {
+   "title": "О проекте",
+   "padding": 18,
+   "blocks": [
+    {
+     "type": "hero",
+     "color": "primary",
+     "title": "Меньше экрана.\nБольше жизни.",
+     "text": "LINES — офлайн-прогулки и встречи на городских линиях. Выбирай по интересам и приходи знакомиться вживую."
+    },
+    {
+     "type": "text",
+     "text": "Организаторы сами создают события и ставят линию на карте. Участие бесплатное, организатора можно поддержать после прогулки."
+    },
+    {
+     "type": "button",
+     "text": "Наш Telegram",
+     "style": "telegram",
+     "action": {
+      "type": "open_url",
+      "url": "https://t.me/"
+     }
+    }
+   ]
+  },
+  "org_home": {
+   "padding": 18,
+   "blocks": [
+    {
+     "type": "org_header"
+    },
+    {
+     "type": "kpi_row",
+     "items": [
+      {
+       "value": "{org_events}",
+       "label": "события"
+      },
+      {
+       "value": "{org_bookings}",
+       "label": "записи"
+      },
+      {
+       "value": "{org_rating}",
+       "label": "рейтинг"
+      }
+     ]
+    },
+    {
+     "type": "button",
+     "text": "Создать событие",
+     "icon": "plus",
+     "action": {
+      "type": "create_event"
+     }
+    },
+    {
+     "type": "title",
+     "text": "Ближайшее",
+     "size": 16,
+     "margin_top": 8
+    },
+    {
+     "type": "org_events"
+    },
+    {
+     "type": "donation_settings",
+     "visible_if": "feature:donations"
+    }
+   ]
+  },
+  "org_stats": {
+   "padding": 18,
+   "blocks": [
+    {
+     "type": "title",
+     "text": "Статистика"
+    },
+    {
+     "type": "kpi_grid",
+     "items": [
+      {
+       "value": "{org_events}",
+       "label": "активные события"
+      },
+      {
+       "value": "{org_bookings}",
+       "label": "записи на них"
+      },
+      {
+       "value": "{org_rating} ★",
+       "label": "ваш рейтинг"
+      }
+     ]
+    },
+    {
+     "type": "note",
+     "icon": "chart",
+     "color": "#e7f0ff",
+     "text": "Подробная статистика по явке и повторным визитам появится после ваших первых событий."
+    }
+   ]
+  }
+ },
+ "i18n": {
+  "uz": {},
+  "en": {}
+ }
+}
