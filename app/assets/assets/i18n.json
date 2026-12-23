@@ -664,7 +664,9 @@
   "Вы в листе ожидания: {0}-й. Проверяйте место по этой ссылке.": "Siz kutish ro‘yxatida {0}-o‘rindasiz. Joy bo‘shaganini shu havolada tekshiring.",
   "Google не разрешает вход во встроенном браузере. Откройте страницу в Chrome или Safari либо войдите через Telegram.": "Google ilova ichidagi brauzerda kirishga ruxsat bermaydi. Sahifani Chrome yoki Safari’da oching yoki Telegram orqali kiring.",
   "Откройте бот LINES, нажмите в нём «Старт» и вернитесь на эту страницу.": "LINES botini oching, «Start»ni bosing va shu sahifaga qayting.",
-  "Открыть Telegram": "Telegramni ochish"
+  "Открыть Telegram": "Telegramni ochish",
+  "по Ташкенту": "Toshkent vaqti bilan",
+  "Время по Ташкенту": "Toshkent vaqti bilan"
  },
  "en": {
   "Записано {0} из {1}": "Booked {0} of {1}",
@@ -1331,6 +1333,8 @@
   "Вы в листе ожидания: {0}-й. Проверяйте место по этой ссылке.": "You're number {0} on the waitlist. Check this link for a free spot.",
   "Google не разрешает вход во встроенном браузере. Откройте страницу в Chrome или Safari либо войдите через Telegram.": "Google doesn't allow sign-in inside an in-app browser. Open the page in Chrome or Safari, or sign in with Telegram.",
   "Откройте бот LINES, нажмите в нём «Старт» и вернитесь на эту страницу.": "Open the LINES bot, tap Start, and come back to this page.",
-  "Открыть Telegram": "Open Telegram"
+  "Открыть Telegram": "Open Telegram",
+  "по Ташкенту": "Tashkent time",
+  "Время по Ташкенту": "Tashkent time"
  }
 }
